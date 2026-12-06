@@ -5,6 +5,7 @@ fn main() {
         Ok(left) => println!("снято, осталось: {}", left),
         Err(e) => println!("Ошибка: {}", e),
     }
+    println!("Hello, World!");
 }
 
 struct Account {
